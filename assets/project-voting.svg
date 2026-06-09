@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-label="Online voting dashboard preview">
+  <rect width="900" height="520" fill="#0d0d0d"/>
+  <rect x="64" y="54" width="772" height="412" rx="0" fill="#111" stroke="#202020" stroke-width="2"/>
+  <rect x="96" y="92" width="708" height="58" fill="#151515"/>
+  <circle cx="128" cy="121" r="8" fill="#00e5ff"/>
+  <rect x="154" y="113" width="154" height="16" fill="#f0f0f0" opacity=".82"/>
+  <rect x="644" y="108" width="128" height="26" fill="#00e5ff"/>
+  <rect x="96" y="182" width="210" height="236" fill="#0b0b0b" stroke="#242424"/>
+  <rect x="346" y="182" width="210" height="236" fill="#0b0b0b" stroke="#242424"/>
+  <rect x="596" y="182" width="208" height="236" fill="#0b0b0b" stroke="#242424"/>
+  <circle cx="201" cy="253" r="44" fill="#171717" stroke="#00e5ff" stroke-width="5"/>
+  <path d="m180 253 14 15 31-36" fill="none" stroke="#00e5ff" stroke-width="10" stroke-linecap="square"/>
+  <rect x="138" y="328" width="126" height="13" fill="#f0f0f0" opacity=".72"/>
+  <rect x="158" y="357" width="86" height="10" fill="#555"/>
+  <circle cx="451" cy="253" r="44" fill="#171717" stroke="#00e5ff" stroke-width="5"/>
+  <path d="m430 253 14 15 31-36" fill="none" stroke="#00e5ff" stroke-width="10" stroke-linecap="square"/>
+  <rect x="388" y="328" width="126" height="13" fill="#f0f0f0" opacity=".72"/>
+  <rect x="408" y="357" width="86" height="10" fill="#555"/>
+  <circle cx="700" cy="253" r="44" fill="#171717" stroke="#00e5ff" stroke-width="5"/>
+  <path d="m679 253 14 15 31-36" fill="none" stroke="#00e5ff" stroke-width="10" stroke-linecap="square"/>
+  <rect x="637" y="328" width="126" height="13" fill="#f0f0f0" opacity=".72"/>
+  <rect x="657" y="357" width="86" height="10" fill="#555"/>
+  <path d="M96 444h708" stroke="#222"/>
+  <rect x="96" y="444" width="364" height="4" fill="#00e5ff"/>
+</svg>
